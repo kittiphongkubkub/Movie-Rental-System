@@ -68,7 +68,7 @@ Movie Rental System เป็นเว็บแอปพลิเคชันส
 
 1. **Clone โปรเจกต์**
    ```bash
-   git clone https://github.com/yourusername/Project-Datebase-main.git
+   git clone https://github.com/kittiphongkubkub/Movie-Rental-System
    cd Project-Datebase-main
    ```
 
@@ -262,13 +262,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 ผู้พัฒนา
 
 - **Your Name** - Initial work
-
-## 🙏 กิตติกรรมประกาศ
-
-- [Swiper.js](https://swiperjs.com/) - Slider Library
-- [Font Awesome](https://fontawesome.com/) - Icon Library
-- ขอบคุณทุกคนที่มีส่วนร่วมในโปรเจกต์นี้
-
+   https://github.com/kittiphongkubkub
 ---
 
 <div align="center">
